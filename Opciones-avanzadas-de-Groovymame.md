@@ -1,0 +1,1 @@
+En esta página hablaremos de diversas opciones que pueden modificar y/o mejorar la experiencia con este emulador. En construcción.
