@@ -1,1 +1,0 @@
-En esta wiki trataremos documentación, guías y consideraciones sobre RGBuntu. En construcción.
