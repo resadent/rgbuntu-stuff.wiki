@@ -5,6 +5,8 @@ El proceso será el siguiente:
 2. Usaremos un software de particionado (en este caso Minitool Partition Wizard) para hacer una partición exfat en el espacio libre de nuestro pendrive, donde copiaremos la imagen.
 3. Instalaremos esa imagen desde nuestro pendrive en el ssd o hdd objetivo.
 
+# Preparando el pendrive
+
 Para empezar, tenemos que grabar con balena etcher como ya hemos visto anteriormente en un pendrive la imagen minimal, y creará una partición de 2GB con todo el resto libre. En dicho espacio crearemos una partición exfat. Abrimos el software con nuestro pendrive dentro y veremos algo parecido a lo siguiente:
 
 ![](https://i.imgur.com/rf0xXrS.png)
@@ -24,7 +26,7 @@ Ahora tenemos en el explorador de windows un nuevo dispositivo en el cual podrem
 
 ![](https://i.imgur.com/8QgI7Xu.png)
 
-# Iniciando el PC desde este el pendrive
+# Iniciando el PC desde el pendrive
 
 **Nota**: La bios de nuestro PC ha de tener habilitado el arranque por USB como primera opción. Para entrar a la BIOS, tenéis que conectar un monitor a vuestro PC, y ese monitor debe ser estándar, a una frecuencia de 31 khz. Si no arranca desde USB, este método no funciona. 
 
