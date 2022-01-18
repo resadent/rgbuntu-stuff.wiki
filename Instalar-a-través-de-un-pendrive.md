@@ -52,4 +52,6 @@ Después pulsaremos sobre “select target” en balena, la mayoría de las vece
 
 La unidad PERDERÁ todos sus datos. Por último le damos al botón de flash, y nuestra imagen se grabará. Para salir solo tenemos que pulsar el botón salir de la sesión, tras lo cual veremos un menú que nos permitirá apagar o reiniciar.
 
+![](https://i.imgur.com/Qg9G9wd.png)
+
 **Nota importante**: si se nos pide la **contraseña** en cualquier paso, es **arcade**.
