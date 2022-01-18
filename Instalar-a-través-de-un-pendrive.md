@@ -22,16 +22,22 @@ Una vez todo correcto pulsaremos abajo en el panel izquierdo sobre aplicar y en 
 
 Ahora tenemos en el explorador de windows un nuevo dispositivo en el cual podremos copiar con normalidad nuestra imagen de rgbuntu, en formato .img, .img.xz ó .img.gz:
 
+![](https://i.imgur.com/8QgI7Xu.png)
 
+# Iniciando el PC desde este el pendrive
 
-Ahora toca meter el pendrive en el pc objetivo. Citamos el epígrafe anterior:
-La bios de nuestro PC ha de tener habilitado el arranque por USB como primera opción. Para entrar a la BIOS, tenéis que conectar un monitor a vuestro PC, y ese monitor debe ser estándar, a una frecuencia de 31 khz; o  también podéis cambiarlo si la bios de vuestra gráfica muestra el arranque de la bios. Si no bootea desde USB , este método no funciona. 
+**Nota**: La bios de nuestro PC ha de tener habilitado el arranque por USB como primera opción. Para entrar a la BIOS, tenéis que conectar un monitor a vuestro PC, y ese monitor debe ser estándar, a una frecuencia de 31 khz; o  también podéis cambiarlo si la bios de vuestra gráfica muestra el arranque de la bios. Si no bootea desde USB , este método no funciona. 
 Si todo ha ido bien veremos este escritorio, y haciendo doble click izquierdo sobre la partición que hemos creado anteriormente la montaremos. Es posible que se nos pida la contraseña en este caso, que es arcade:
 
-Hecho eso hacemos doble click sobre balenaEtcher-.AppImage y veremos la interfaz de Balena (nota: en versiones posteriores el archivo se llama simplemente balena Ether):
+![](https://i.imgur.com/bUY6q0K.png)
 
+Hecho eso hacemos doble click sobre balenaEtcher-.AppImage y veremos la interfaz de Balena (nota: en versiones posteriores el archivo se llama simplemente balena Etcher):
+
+![](https://i.imgur.com/5SXgFMl.png)
 
 Una vez pulsemos flash from drive veremos una ventana como esta:
+
+![](https://i.imgur.com/Pcm5pkq.png)
 
 Nótese que abajo a la izquierda tenemos nuestra unidad montada, solo tendremos que clicarla y hacer doble click sobre la imagen objetivo, que en esta guía por motivos ilustrativos será la propia imagen minimal:
 
