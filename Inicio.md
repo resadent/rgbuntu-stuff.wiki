@@ -1,0 +1,1 @@
+Bienvenido a la Wiki de RGBuntu! Aquí recogemos documentación sobre la distro de una forma amigable y asequible.
