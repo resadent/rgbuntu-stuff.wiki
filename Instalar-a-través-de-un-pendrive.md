@@ -1,7 +1,7 @@
 Ofrecemos una imagen de pendrive que dispone de un escritorio mínimo con balena etcher en el mismo, desde el cual podemos quemar una imagen guardada en una partición adicional en el mismo disco o incluso compartida por red a través de Windows (esto haría falta documentarlo futuramente). Nos vale con un **pendrive de al menos 32gb** para este cometido. Gracias a este método no necesitaremos sacar nuestro ssd/disco duro del pc a usar.
 
 El proceso será el siguiente: 
-1. Grabaremos la imagen con balena etcher 
+1. [Grabaremos la imagen con balena etcher](https://github.com/resadent/rgbuntu-stuff/wiki/Grabando-la-imagen), de la misma forma en que grabaríamos la distro propiamente dicha.
 2. Usaremos un software de particionado (en este caso Minitool Partition Wizard) para hacer una partición exfat en el espacio libre de nuestro pendrive, donde copiaremos la imagen.
 3. Instalaremos esa imagen desde nuestro pendrive en el ssd o hdd objetivo.
 
