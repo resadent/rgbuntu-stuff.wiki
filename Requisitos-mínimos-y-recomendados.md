@@ -18,5 +18,5 @@ Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. D
 # Sistemas 3D / reducción de latencia+ (recomendado)
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes.
 
-# Óptimo (reducción de latencia++, PS2 por software)
+# Óptimo / reducción de latencia++
 Con este sistema podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye PCSX2 por Software (mayor fidelidad), los juegos de wine más exigentes o las opciones más altas de frame delay en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación.
