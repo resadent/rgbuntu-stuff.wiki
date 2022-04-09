@@ -10,7 +10,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 | Disco mecánico  | Disco SSD 32GB  | Disco SSD 64GB| - | - |
 
 # Sistemas 2D (base)
-Un pc con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
+Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
 # Sistemas 3D / reducción latencia (mínimo recomendable)
 Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros).
@@ -19,4 +19,4 @@ Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. D
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes.
 
 # Ideal / reducción de latencia++ (óptimo)
-Con este sistema podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye PCSX2 por Software (mayor fidelidad), los juegos de wine más exigentes o las opciones más altas de frame delay en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación.
+Podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye PCSX2 por Software (mayor fidelidad), los juegos de wine más exigentes o las opciones más altas de frame delay en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación.
