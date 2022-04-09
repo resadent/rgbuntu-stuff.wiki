@@ -2,7 +2,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 
 | Sistemas 2D (base) | Sistemas 3D / reducción latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal (reducción de latencia++, PS2 por software) |
 | ------------- | ------------- | ------------- | ------------- |
-| CPU x64 | CPU Intel core/pentium gen 2 o superior / Athlon basado en Ryzen  | CPU Intel core i5 gen 4 o superior / AMD Ryzen o superior | CPU Intel core gen 10 o superior / AMD Ryzen gen 3 o superior |
+| CPU x64 | CPU Intel core/pentium gen 2 o superior / Athlon basado en Ryzen  | CPU Intel core i5/i7 gen 4 o superior / AMD Ryzen o superior | CPU Intel core gen 10 o superior / AMD Ryzen gen 3 o superior |
 | 1GB de RAM  | 4GB de RAM  | 8GB de RAM | - | - |
 | Tarjeta AMD 9000 ó superior  | Tarjeta AMD HD 5000 de 512MB de RAM  | [Tarjeta AMD GCN de 1GB](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Radeon_HD_7000_series) | - |
 | Disco mecánico  | Disco SSD 32GB  | Disco SSD 64GB| - | - |
@@ -17,4 +17,4 @@ Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. D
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes.
 
 # Ideal (reducción de latencia++, PS2 por software)
-Con este sistema podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye PCSX2 por Software (mayor fidelidad), los juegos de wine más exigentes o las opciones más altas de frame delay en Mame y Retroarch.
+Con este sistema podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye PCSX2 por Software (mayor fidelidad), los juegos de wine más exigentes o las opciones más altas de frame delay en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación.
