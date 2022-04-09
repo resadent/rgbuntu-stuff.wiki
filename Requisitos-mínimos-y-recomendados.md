@@ -1,6 +1,6 @@
 En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son muy dispares entre unos y otros. Nuestras recomendaciones son las siguientes:
 
-**NOTA**: las **opciones de reducción de latencia** son **frame delay**, **hard gpu sync** y **runahead**.
+**NOTA**: las opciones de reducción de latencia son **frame delay**, **hard gpu sync** y **runahead**.
 
 | Sistemas 2D (base) | Sistemas 3D / reducción latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Óptimo / reducción de latencia++ |
 | ------------- | ------------- | ------------- | ------------- |
