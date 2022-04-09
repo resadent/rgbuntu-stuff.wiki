@@ -2,7 +2,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 
 **NOTA**: las opciones de reducción de latencia son **frame delay**, **hard gpu sync** y **runahead**.
 
-| Sistemas 2D (base) | Sistemas 3D / reducción latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal / reducción de latencia++ (óptimo) |
+| Sistemas 2D (base) | Sistemas 3D / reducción de latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal / reducción de latencia++ (óptimo) |
 | ------------- | ------------- | ------------- | ------------- |
 | CPU x64 | CPU Intel core/pentium gen 2 o superior / AMD Athlon basado en Zen  | CPU Intel core i5/i7 gen 4 o superior / AMD Ryzen o superior | CPU Intel core i3 gen 10 o superior / AMD Ryzen gen 3 o superior |
 | 1GB de RAM  | 4GB de RAM  | 8GB de RAM | - | - |
@@ -12,7 +12,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 # Sistemas 2D (base)
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
-# Sistemas 3D / reducción latencia (mínimo recomendable)
+# Sistemas 3D / reducción de latencia (mínimo recomendable)
 Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros).
 
 # Sistemas 3D / reducción de latencia+ (recomendado)
