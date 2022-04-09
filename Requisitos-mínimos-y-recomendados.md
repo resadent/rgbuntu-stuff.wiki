@@ -1,6 +1,6 @@
 En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son muy dispares entre unos y otros. Nuestras recomendaciones son las siguientes:
 
-| Sistemas 2D (base) | Sistemas 3D / reducción latencia (mínimo) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal (reducción de latencia++, PS2 por software) |
+| Sistemas 2D (base) | Sistemas 3D / reducción latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal (reducción de latencia++, PS2 por software) |
 | ------------- | ------------- | ------------- | ------------- |
 | CPU x64 | CPU Intel core gen 2 o superior / Athlon basado en Ryzen  | CPU Intel core i5 gen 4 o superior / AMD Ryzen o superior | CPU Intel core gen 10 o superior / AMD Ryzen gen 3 o superior |
 | 1GB de RAM  | 4GB de RAM  | 8GB de RAM | - | - |
