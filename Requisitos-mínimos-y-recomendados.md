@@ -13,7 +13,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
 # Sistemas 3D / reducción de latencia (mínimo recomendable)
-Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros).
+Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM.
 
 # Sistemas 3D / reducción de latencia+ (recomendado)
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes (pcsx2, algunos juegos de wine).
