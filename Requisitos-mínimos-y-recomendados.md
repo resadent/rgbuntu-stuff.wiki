@@ -13,10 +13,10 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
 # Sistemas 3D / reducción de latencia (mínimo recomendable)
-Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM. Ejemplo: Pentium G3260 (~18 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 90 euros.
+Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del emulador las opciones de reducción de latencia serán asequibles, además los que utilizan 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM. Ejemplo: Pentium G3260 (~18 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 90 euros.
 
 # Sistemas 3D / reducción de latencia+ (recomendado)
-Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes (pcsx2, algunos juegos de wine). Ejemplo: Intel Xeon E3 1230 v3 (~50 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 120 euros.
+Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes (pcsx2 por software, algunos juegos de wine). Ejemplo: Intel Xeon E3 1230 v3 (~50 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 120 euros.
 
 # Ideal / reducción de latencia++ (óptimo)
 Podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye **PCSX2** por software (mayor fidelidad), los juegos de **wine** más exigentes o las opciones más altas de **frame delay** en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación. Ejemplo recomendado: Intel Core i3 12100F (~120 euros), en este nos tendremos que rascar más el bolsillo con la placa y la memoria (~250 euros en total).
