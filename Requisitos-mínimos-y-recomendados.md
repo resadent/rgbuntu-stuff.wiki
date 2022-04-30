@@ -4,7 +4,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 
 | Sistemas 2D (base) | Sistemas 3D / reducción de latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal / reducción de latencia++ (óptimo) |
 | ------------- | ------------- | ------------- | ------------- |
-| CPU x64 | CPU Intel core/pentium gen 2 o superior / AMD Athlon basado en Zen  | CPU Intel core i5/i7 gen 4 o superior / AMD Ryzen o superior | CPU Intel core i3 gen 10 o superior / AMD Ryzen gen 3 o superior |
+| CPU x64 | CPU Intel core/pentium gen 2 o superior / AMD Athlon basado en Zen  | CPU Intel core i5/i7 gen 4 o superior (Xeon equivalente) / AMD Ryzen o superior | CPU Intel core i3 gen 10 o superior / AMD Ryzen gen 3 o superior |
 | 1GB de RAM  | 2GB de RAM  | 4GB de RAM | 8GB de RAM |
 | Tarjeta AMD 9000 ó superior  | Tarjeta AMD HD 5000 de 512MB de RAM  | [Tarjeta AMD GCN de 1GB](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Radeon_HD_7000_series) | - |
 | Disco mecánico  | Disco SSD 32GB  | Disco SSD 64GB| - | - |
@@ -13,10 +13,10 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
 # Sistemas 3D / reducción de latencia (mínimo recomendable)
-Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM.
+Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del sistema las opciones de reducción de latencia serán asequibles, además los sistemas 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM. Ejemplo: Pentium G3260 (~18 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 90 euros.
 
 # Sistemas 3D / reducción de latencia+ (recomendado)
-Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes (pcsx2, algunos juegos de wine).
+Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas y algunos sistemas/juegos especialmente exigentes (pcsx2, algunos juegos de wine). Ejemplo: Intel Xeon E3 1230 v3 (~50 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por 120 euros.
 
 # Ideal / reducción de latencia++ (óptimo)
-Podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye **PCSX2** por software (mayor fidelidad), los juegos de **wine** más exigentes o las opciones más altas de **frame delay** en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación.
+Podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye **PCSX2** por software (mayor fidelidad), los juegos de **wine** más exigentes o las opciones más altas de **frame delay** en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación. Ejemplo recomendado: Intel Core i3 12100F (~120 euros), en este nos tendremos que rascar más el bolsillo con la placa y la memoria (~250 euros en total).
