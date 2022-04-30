@@ -13,7 +13,7 @@ En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son mu
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D.
 
 # Sistemas 3D / reducción de latencia (mínimo recomendable)
-Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del emulador las opciones de reducción de latencia serán asequibles, además los que utilizan 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM. Ejemplo: Pentium G3260 (~18 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por ~90 euros.
+Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. Dependiendo del emulador las opciones de reducción de latencia serán asequibles (frame delay 1-6 en RA), además los que utilizan 3D pueden dar problemas con una GPU de este tipo (Dreamcast entre otros). Los juegos más modernos pueden necesitar más RAM. Ejemplo: Pentium G3260 (~18 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por ~90 euros.
 
 # Sistemas 3D / reducción de latencia+ (recomendado)
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas (frame delay 8-15 en RA) y algunos sistemas/juegos especialmente exigentes (pcsx2 por software). Ejemplo: Intel Xeon E3 1230 v3 (~50 euros en AliExpress), comprando en AliExpress procesador + RAM + placa base salen por ~120 euros.
