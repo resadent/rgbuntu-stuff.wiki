@@ -1,4 +1,4 @@
-En rgbuntu tenemos muy diversos sistemas, y los requisitos de rendimiento son muy dispares entre unos y otros. Nuestras recomendaciones son las siguientes:
+En rgbuntu tenemos una gran cantidad de sistemas, y los requisitos de rendimiento son muy dispares entre unos y otros. Nuestras recomendaciones son las siguientes:
 
 **NOTA**: las opciones de reducción de latencia son **frame delay**, **hard gpu sync** y **runahead**.
 
