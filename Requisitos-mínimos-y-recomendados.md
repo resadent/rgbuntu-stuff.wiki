@@ -4,7 +4,7 @@ En rgbuntu tenemos una gran cantidad de sistemas, y los requisitos de rendimient
 
 | Sistemas 2D / 3D básicos (mínimo funcional) | Sistemas 3D / reducción de latencia (mínimo recomendable) | Sistemas 3D / reducción de latencia+ (recomendado) | Ideal / reducción de latencia++ (óptimo) |
 | ------------- | ------------- | ------------- | ------------- |
-| CPU x64 | CPU Intel core/pentium gen 2 o superior / AMD Athlon basado en Zen  | CPU Intel core i5/i7 gen 4 o superior (Xeon equivalente) / AMD Ryzen o superior | CPU Intel core i3 gen 9 o superior / AMD Ryzen gen 3 o superior |
+| CPU x86 de 64 bits | CPU Intel core/pentium gen 2 o superior / AMD Athlon basado en Zen  | CPU Intel core i5/i7 gen 4 o superior (Xeon equivalente) / AMD Ryzen o superior | CPU Intel core i3 gen 9 o superior / AMD Ryzen gen 3 o superior |
 | 1GB de RAM  | 2GB de RAM  | 4GB de RAM | 8GB de RAM |
 | Tarjeta ATI 9400 o mejor  | Tarjeta AMD HD 5000 de 512MB de RAM  | [Tarjeta AMD GCN de 1GB](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Radeon_HD_7000_series) | - |
 | Disco mecánico  | Disco SSD 32GB  | Disco SSD 64GB| - | - |
