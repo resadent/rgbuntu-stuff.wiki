@@ -10,8 +10,10 @@ Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando 
 
 # Hard GPU Sync (sincronía estricta de GPU).
 **Por defecto: OFF (apagado). Impacto: moderado.**
-Esta opción fuerza una sincronización más estricta entre la CPU y la GPU, especialmente cuando se usa sincronía vertical (activada por defecto). Puede reducir la latencia notablemente. Activarla aumenta el consumo de procesador (CPU).
+Esta opción fuerza una sincronización más estricta entre el procesador (CPU) y la gráfica (GPU), especialmente cuando se usa sincronía vertical (activada por defecto). Puede reducir la latencia notablemente. Activarla aumenta el consumo de la CPU.
 
 Estas opciones se pueden modificar en el menú de Retroarch (F1 cuando se ejecuta algún núcleo del mismo) bajo el menú Settings -> Latency. Para salvar los cambios, se ha de guardar con la opción "Save Core Override".
+
+Los valores por defecto son aquellos de la versión de RGBUntu: "Last one reworked".
 
 (en construcción, falta añadir imágenes)
