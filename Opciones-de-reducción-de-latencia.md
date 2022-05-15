@@ -10,7 +10,7 @@ El valor óptimo en este sentido es el máximo que nos permita jugar sin ralenti
 **Por defecto: 2 (sistemas 2D), 0 (sistemas 3D). Impacto: alto.**
 Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Cada valor adicional aumenta el uso de recursos (especialmente procesador) de nuestro sistema (**1 = 2x, 2 = 3x, 3 = 4x**...).
 
-El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no rompa la lógica del juego.
+El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no produzca errores evidentes.
 
 # Hard GPU Sync (sincronía estricta de GPU).
 **Por defecto: OFF (apagado). Impacto: moderado.**
