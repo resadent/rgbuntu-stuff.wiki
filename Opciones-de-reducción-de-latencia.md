@@ -2,7 +2,7 @@ Las técnicas usadas para reducir la latencia en los sistemas que utililizan ret
 
 # Frame Delay (retraso de cuadro).
 **Por defecto: 1. Impacto: moderado.**
-Esta característica retrasa el inicio del cómputo de cada cuadro de nuestro videojuego, de forma que la entrada del mando o teclado es más próxima al momento en que es computado el cuadro en pantalla. Dependiendo del sistema y del PC de dispongamos, podremos asignar un valor de entre 0 y 15. El valor óptimo en este sentido es el máximo que nos permita jugar sin ralentizaciones. Cada número adicional impactará en el rendimiento del procesador (CPU).
+Esta característica retrasa el inicio del cómputo de cada cuadro de nuestro videojuego, de forma que cada entrada del mando o teclado es más próxima al momento en que es computado el cuadro en pantalla. Dependiendo del sistema y del PC de dispongamos, podremos asignar un valor de entre 0 y 15. El valor óptimo en este sentido es el máximo que nos permita jugar sin ralentizaciones. Cada número adicional impactará en el rendimiento del procesador (CPU).
 
 # Runahead (cómputo adelantado).
 **Por defecto: 2 (sistemas 2D), 0 (sistemas 3D). Impacto: alto.**
