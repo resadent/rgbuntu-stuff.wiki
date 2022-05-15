@@ -6,7 +6,7 @@ Esta característica retrasa el inicio del cómputo de cada cuadro de nuestro vi
 
 # Runahead (cómputo adelantado).
 **Por defecto: 2 (sistemas 2D), 0 (sistemas 3D). Impacto: alto.**
-Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Gracias a ella podremos saltarnos varios cuadros del videojuego, si éste por diseño tiene varios cuadros de retraso para cada entrada de mando. Cada valor adicional **duplica el uso de recursos** (especialmente procesador) de nuestro sistema (**1 = 2x, 2 = 4x, 3 = 6x**...). El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no rompa la lógica del juego.
+Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Gracias a ella podremos saltarnos varios cuadros del videojuego. Cada valor adicional **duplica el uso de recursos** (especialmente procesador) de nuestro sistema (**1 = 2x, 2 = 4x, 3 = 6x**...). El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no rompa la lógica del juego.
 
 # Hard GPU Sync (sincronía estricta de GPU).
 **Por defecto: OFF (apagado). Impacto: moderado.**
