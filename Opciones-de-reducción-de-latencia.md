@@ -8,7 +8,7 @@ El valor óptimo en este sentido es el máximo que nos permita jugar sin ralenti
 
 # Runahead (cómputo adelantado).
 **Por defecto: 2 (sistemas 2D), 0 (sistemas 3D).**
-Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Cada valor adicional aumenta el uso de recursos (especialmente procesador) de nuestro sistema (**1 = 2x, 2 = 3x, 3 = 4x**...).
+Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Cada valor adicional aumenta el uso de recursos (especialmente procesador) de nuestro sistema, en torno a un 40-60% por cada valor adicional.
 
 El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no produzca errores evidentes.
 
