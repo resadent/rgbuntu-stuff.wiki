@@ -7,7 +7,7 @@ Esta característica retrasa el inicio del cómputo de cada cuadro de nuestro vi
 El valor óptimo en este sentido es el máximo que nos permita jugar sin ralentizaciones. Cada número adicional impactará en el rendimiento del procesador (CPU).
 
 # Runahead (cómputo adelantado).
-**Por defecto: 2 (sistemas 2D), 0 (sistemas 3D). Impacto: alto.**
+**Por defecto: 2 (sistemas 2D), 0 (sistemas 3D).**
 Esta técnica consiste en computar varios cuadros a la vez, de forma que cuando pulsamos un botón, el juego se saltará el número de cuadros especificado. Cada valor adicional aumenta el uso de recursos (especialmente procesador) de nuestro sistema (**1 = 2x, 2 = 3x, 3 = 4x**...).
 
 El valor óptimo será aquel que nos permita jugar sin ralentizaciones y que no produzca errores evidentes.
