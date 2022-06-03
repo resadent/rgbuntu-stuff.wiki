@@ -18,7 +18,7 @@ Con este sistema podremos hacer funcionar la mayoría de sistemas con soltura. D
 # Sistemas 3D / reducción de latencia+ (recomendado)
 Con un sistema de estas características podremos realizar el 90% de lo que permite RGBUntu, quitando las opciones de reducción de latencia más agresivas (frame delay 8-15 en RA) y algún sistema/juego especialmente exigente (pcsx2 por software). Ejemplo: Intel Xeon E3 1230 v3 (~50 euros en AliExpress o Ebay), comprando en AliExpress procesador + RAM + placa base + disipador salen por ~120 euros. Esta es posiblemente la mejor opción calidad-precio.
 
-**NOTA**: PCSX2 por software puede beneficiarse de una CPU de seis núcleos o más. Si es nuestro principal emulador, puede interesarnos una CPU Ryzen 5 1600 ó 2600, o una generación más moderna. El ajuste que permite esto no está incluido en RGBuntu a fecha 3 de junio de 2022.
+**NOTA**: PCSX2 por software puede beneficiarse de una CPU de seis núcleos o más. Si es nuestro principal emulador, puede interesarnos una de dicho número de núcleos (un ryzen ó un intel gama entusiasta haswell o mejor). El ajuste que permite esto no está incluido en RGBuntu a fecha 3 de junio de 2022.
 
 # Ideal / reducción de latencia++ (óptimo)
 Podremos utilizar la totalidad de opciones de RGBUntu sin hacer concesión alguna. Esto incluye **PCSX2** por software (mayor fidelidad), los juegos de **wine** más exigentes o las opciones más altas de **frame delay** en Mame y Retroarch. Nótese que las CPUs i3 gen 10 en adelante están incluidas en esta recomendación. Ejemplo recomendado: Intel Core i3 12100F (~120 euros), en este nos tendremos que rascar más el bolsillo con la placa y la memoria (~250 euros en total).
