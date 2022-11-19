@@ -8,8 +8,9 @@ En rgbuntu tenemos una gran cantidad de sistemas, y los requisitos de rendimient
 | 1GB de RAM  | 2GB de RAM  | 4GB de RAM | 8GB de RAM |
 | Tarjeta ATI 9000  | Tarjeta AMD HD 5000 de 512MB de RAM  | [Tarjeta AMD GCN de 1GB](https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units#Radeon_HD_7000_series)*1 | - |
 | Disco mecánico  | Disco SSD 32GB  | Disco SSD 64GB| - | - |
-*1 columa architecture fab: gcn 1st gen, gcn 2nd gen
 
+
+*1 columa architecture fab: gcn 1st gen, gcn 2nd gen
 # Sistemas 2D / 3D básicos (mínimo funcional)
 Un PC con estas características nos permitirá hacer funcionar la mayoría de sistemas que no soporten gráficos 3D. Sistemas 3D sencillos como PSX pueden funcionar, dependiendo del equipo.
 
